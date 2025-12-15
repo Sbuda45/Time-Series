@@ -150,6 +150,22 @@ Navigate through tabs to view different analyses:
 - **File → Export Anomalies...**: Export anomaly report to CSV
 - **File → Export Report...**: Export comprehensive analysis report
 
+## Results Images
+### Main Menu
+![Normal](doc/Image_1.png)
+
+### Visualization
+![Normal](doc/Image_2.png)
+
+### Decomposition
+![Normal](doc/Image_3.png)
+
+### Forecast
+![Normal](doc/Image_4.png)
+
+### Anomalies
+![Normal](doc/Image_5.png)
+
 ## 🏗️ Project Structure
 
 ```
